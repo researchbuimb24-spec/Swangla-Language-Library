@@ -1,5 +1,6 @@
-"""Structured beginner learning module for Swangla / Pattani (`patt1248`)."""
+"""Structured beginner learning module and 4-module curriculum."""
 
+from .curriculum import LearningCurriculum
 from .foundation import Learner
 
-__all__ = ["Learner"]
+__all__ = ["Learner", "LearningCurriculum"]

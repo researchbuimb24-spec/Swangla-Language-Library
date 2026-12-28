@@ -16,6 +16,7 @@ from .models import (
     VALID_VARIETY_SCOPES,
     VALID_VERIFICATION_STATUSES,
 )
+from .pipeline import acquisition_breakdown, import_from_sqlite
 from .schema_v2 import VocabRecord, format_swg_id
 from .search import search_entries
 from .sqlite_store import SQLiteDictionaryStore, default_sqlite_path
@@ -40,6 +41,7 @@ __all__ = [
     "VOCABULARY_TARGET",
     "VerificationError",
     "VocabRecord",
+    "acquisition_breakdown",
     "audit_dictionary",
     "compute_stats",
     "default_data_dir",
@@ -48,6 +50,7 @@ __all__ = [
     "find_duplicates",
     "format_swg_id",
     "import_entries",
+    "import_from_sqlite",
     "load_sources_registry",
     "search_entries",
     "transition_status",

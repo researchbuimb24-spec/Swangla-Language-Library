@@ -1,0 +1,15 @@
+{
+  "consent_record_id": "",
+  "speaker_id": "",
+  "date_recorded": "",
+  "researcher_id": "",
+  "village": null,
+  "variety_scope": "",
+  "consent_granted_for_research": false,
+  "consent_granted_for_public_text": false,
+  "consent_granted_for_audio_sharing": false,
+  "public_attribution_allowed": false,
+  "withdrawal_procedure_explained": false,
+  "license_agreed": "",
+  "notes": ""
+}

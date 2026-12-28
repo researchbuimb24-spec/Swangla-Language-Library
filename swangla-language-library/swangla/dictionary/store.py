@@ -9,17 +9,18 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from ..paths import resolve_data_dir, resolve_sources_path
 from .models import DictionaryEntry, EntryValidationError
 
 
 def default_data_dir() -> Path:
-    """Return the repository's default ``data/`` directory."""
-    return Path(__file__).resolve().parents[2] / "data"
+    """Return the resolved ``data/`` directory (checkout, env, or pip install)."""
+    return resolve_data_dir()
 
 
 def default_sources_path() -> Path:
-    """Return the repository's default ``sources.json`` path."""
-    return Path(__file__).resolve().parents[2] / "sources.json"
+    """Return the resolved ``sources.json`` path (checkout, env, or pip install)."""
+    return resolve_sources_path()
 
 
 def load_sources_registry(path: Path | str | None = None) -> dict[str, dict[str, Any]]:

@@ -4,11 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "swangla-language-library"
-version = "0.2.0"
+version = "0.7.0"
 description = "Research-based Python library for the Swangla-associated Pattani/Manchad variety (Glottocode: patt1248, ISO 639-3: lae) spoken in the Pattan Valley, Lahaul and Spiti, Himachal Pradesh, India."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT (code) / Per-source licensing (data; see sources.json)" }
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [
     { name = "Swangla Language Research Project" }
 ]
@@ -32,6 +33,46 @@ swangla = "swangla.cli:main"
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["swangla*"]
+
+[tool.setuptools.data-files]
+"share/swangla-language-library" = ["sources.json", "LICENSE"]
+"share/swangla-language-library/data" = [
+    "data/ai_suggestions.json",
+    "data/alphabet.json",
+    "data/conversations.json",
+    "data/dictionary.json",
+    "data/orthography.json",
+    "data/phonology_phoible.json",
+    "data/phrases.json",
+    "data/pronunciation_guide.json",
+    "data/proverbs.json",
+    "data/questions.json",
+    "data/sentences.json",
+    "data/swangla.db",
+    "data/transliteration_table.json",
+    "data/typology_patt1248.json",
+]
+"share/swangla-language-library/data/corpus" = [
+    "data/corpus/conversations.json",
+    "data/corpus/educational_texts.json",
+    "data/corpus/folktales.json",
+    "data/corpus/historical_sentences.json",
+    "data/corpus/literature.json",
+    "data/corpus/modern_sentences.json",
+    "data/corpus/proverbs.json",
+    "data/corpus/questions.json",
+    "data/corpus/songs.json",
+]
+"share/swangla-language-library/data/archive" = [
+    "data/archive/community_books.json",
+    "data/archive/educational_material.json",
+    "data/archive/folk_stories.json",
+    "data/archive/historical_texts.json",
+    "data/archive/oral_histories.json",
+    "data/archive/proverbs.json",
+    "data/archive/traditional_literature.json",
+    "data/archive/traditional_songs.json",
+]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

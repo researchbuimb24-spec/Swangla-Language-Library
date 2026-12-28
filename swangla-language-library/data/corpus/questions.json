@@ -1,0 +1,133 @@
+{
+  "metadata": {
+    "dataset": "questions",
+    "count": 8,
+    "by_dialect": {
+      "chamba_lahuli": 2,
+      "general_manchati_pattani": 6
+    },
+    "note": "Scan-verified public-domain LSI (1909) questions."
+  },
+  "entries": [
+    {
+      "id": "CRP-SEN-LSI-220",
+      "original_text": "Kanu min chhi?",
+      "transliteration": "Kanu min chhi?",
+      "translation": "What is your name?",
+      "source_id": "lsi-1909-v3p1",
+      "source_locator": "Vol. III, Part I, p. 564, item 220, col. Manchāṭī (Lahul)",
+      "dialect": "general_manchati_pattani",
+      "collection_date": "1899-1905 (published 1909)",
+      "contributor_attribution": "Historical survey (LSI Vol. III Part I)",
+      "license": "Public Domain",
+      "verification_status": "sourced_unverified",
+      "category": "introducing_yourself",
+      "notes": "No copula needed in this equative question."
+    },
+    {
+      "id": "CRP-SEN-LSI-221",
+      "original_text": "Di rhang taipa shut’?",
+      "transliteration": "Di rhang taipa shut’?",
+      "translation": "How old is this horse?",
+      "source_id": "lsi-1909-v3p1",
+      "source_locator": "Vol. III, Part I, p. 564, item 221, col. Manchāṭī (Lahul)",
+      "dialect": "general_manchati_pattani",
+      "collection_date": "1899-1905 (published 1909)",
+      "contributor_attribution": "Historical survey (LSI Vol. III Part I)",
+      "license": "Public Domain",
+      "verification_status": "sourced_unverified",
+      "category": "asking_questions",
+      "notes": "Interrogative sentence ending in copula shut’."
+    },
+    {
+      "id": "CRP-SEN-LSI-222",
+      "original_text": "Kashmir der-tsi anyo oi tot’?",
+      "transliteration": "Kashmir der-tsi anyo oi tot’?",
+      "translation": "How far is it from here to Kashmir?",
+      "source_id": "lsi-1909-v3p1",
+      "source_locator": "Vol. III, Part I, p. 564, item 222, col. Manchāṭī (Lahul)",
+      "dialect": "general_manchati_pattani",
+      "collection_date": "1899-1905 (published 1909)",
+      "contributor_attribution": "Historical survey (LSI Vol. III Part I)",
+      "license": "Public Domain",
+      "verification_status": "sourced_unverified",
+      "category": "asking_for_directions",
+      "notes": "Ablative -tsi attached to locative der."
+    },
+    {
+      "id": "CRP-SEN-LSI-223",
+      "original_text": "Kanu bā-u ghar-rang tai-mi yo tore?",
+      "transliteration": "Kanu bā-u ghar-rang tai-mi yo tore?",
+      "translation": "How many sons are there in your father’s house?",
+      "source_id": "lsi-1909-v3p1",
+      "source_locator": "Vol. III, Part I, p. 564, item 223, col. Manchāṭī (Lahul)",
+      "dialect": "general_manchati_pattani",
+      "collection_date": "1899-1905 (published 1909)",
+      "contributor_attribution": "Historical survey (LSI Vol. III Part I)",
+      "license": "Public Domain",
+      "verification_status": "sourced_unverified",
+      "category": "talking_about_family",
+      "notes": "Locative -rang; genitive -u; plural copula tore."
+    },
+    {
+      "id": "CRP-SEN-LSI-239",
+      "original_text": "Kanu thal-e atu kāṭu a-pak’?",
+      "transliteration": "Kanu thal-e atu kāṭu a-pak’?",
+      "translation": "Whose boy comes behind you?",
+      "source_id": "lsi-1909-v3p1",
+      "source_locator": "Vol. III, Part I, p. 564, item 239, col. Manchāṭī (Lahul)",
+      "dialect": "general_manchati_pattani",
+      "collection_date": "1899-1905 (published 1909)",
+      "contributor_attribution": "Historical survey (LSI Vol. III Part I)",
+      "license": "Public Domain",
+      "verification_status": "sourced_unverified",
+      "category": "asking_questions",
+      "notes": "Scan-verified (p. 564); spelling 'atu' vs 'a-lu' preserved verbatim."
+    },
+    {
+      "id": "CRP-SEN-LSI-240",
+      "original_text": "Kai du atu do-r-tsi tsum-de-na?",
+      "transliteration": "Kai du atu do-r-tsi tsum-de-na?",
+      "translation": "From whom did you buy that?",
+      "source_id": "lsi-1909-v3p1",
+      "source_locator": "Vol. III, Part I, p. 564, item 240, col. Manchāṭī (Lahul)",
+      "dialect": "general_manchati_pattani",
+      "collection_date": "1899-1905 (published 1909)",
+      "contributor_attribution": "Historical survey (LSI Vol. III Part I)",
+      "license": "Public Domain",
+      "verification_status": "sourced_unverified",
+      "category": "buying_something",
+      "notes": "Agentive 2SG pronoun kai (LSI p. 455)."
+    },
+    {
+      "id": "CRP-SEN-LSI-CL-220",
+      "original_text": "Kã ming chhi shu?",
+      "transliteration": "Kã ming chhi shu?",
+      "translation": "What is your name?",
+      "source_id": "lsi-1909-v3p1",
+      "source_locator": "Vol. III, Part I, p. 565, item 220, col. Chamba Lāhuḷī",
+      "dialect": "chamba_lahuli",
+      "collection_date": "1899-1905 (published 1909)",
+      "contributor_attribution": "Historical survey (LSI Vol. III Part I)",
+      "license": "Public Domain",
+      "verification_status": "sourced_unverified",
+      "category": "introducing_yourself",
+      "notes": "Kept separate from Manchāṭī 'Kanu min chhi?'."
+    },
+    {
+      "id": "CRP-SEN-LSI-CL-223",
+      "original_text": "Kã bāo dor tēmi yō tod?",
+      "transliteration": "Kã bāo dor tēmi yō tod?",
+      "translation": "How many sons are there in your father’s house?",
+      "source_id": "lsi-1909-v3p1",
+      "source_locator": "Vol. III, Part I, p. 565, item 223, col. Chamba Lāhuḷī",
+      "dialect": "chamba_lahuli",
+      "collection_date": "1899-1905 (published 1909)",
+      "contributor_attribution": "Historical survey (LSI Vol. III Part I)",
+      "license": "Public Domain",
+      "verification_status": "sourced_unverified",
+      "category": "talking_about_family",
+      "notes": "Kept separate from Manchāṭī."
+    }
+  ]
+}

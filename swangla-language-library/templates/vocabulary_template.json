@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "template": "vocabulary_field_collection",
+    "note": "Blank template only. Leave undocumented fields null. Do not invent values."
+  },
+  "entries": [
+    {
+      "id": "",
+      "original_spelling": "",
+      "roman_transliteration": null,
+      "devanagari": null,
+      "english": null,
+      "hindi": null,
+      "pos": null,
+      "semantic_category": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "village": null,
+      "variety_scope": "swangla_specific | general_manchati_pattani | chamba_lahuli | unknown",
+      "speaker_pronunciation": null,
+      "source_note": null,
+      "collection_date": null,
+      "contributor_id": null,
+      "public_attribution_allowed": false,
+      "consent_granted": false,
+      "license": "CC BY 4.0"
+    }
+  ]
+}

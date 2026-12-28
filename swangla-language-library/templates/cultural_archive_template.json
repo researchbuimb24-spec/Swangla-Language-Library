@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "template": "cultural_archive_document",
+    "allowed_categories": [
+      "traditional_songs",
+      "folk_stories",
+      "oral_histories",
+      "proverbs",
+      "traditional_literature",
+      "historical_texts",
+      "educational_material",
+      "community_books"
+    ],
+    "note": "Blank template only. Never include copyrighted books without written permission."
+  },
+  "document": {
+    "id": "",
+    "category": "",
+    "title": "",
+    "dialect": "",
+    "source_id": null,
+    "copyright_status": "community_permission_granted | cc_by_4_0 | cc_by_sa_4_0 | public_domain | permission_pending_not_redistributable",
+    "consent_granted": false,
+    "contributor_attribution": null,
+    "public_attribution_allowed": false,
+    "language_text": null,
+    "translation_english": null,
+    "collection_date": null,
+    "notes": ""
+  }
+}

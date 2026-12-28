@@ -1,11 +1,11 @@
-"""High-level developer-friendly Dictionary facade."""
+"""High-level developer-friendly Dictionary facade (preserved from v0.2.0)."""
 
 from __future__ import annotations
 
 from pathlib import Path
 from typing import Any
 
-from .dictionary import (
+from ..dictionary import (
     AuditResult,
     DictionaryEntry,
     DictionaryStore,
@@ -23,11 +23,7 @@ from .dictionary import (
 
 
 class Dictionary:
-    """Ergonomic entry point for querying and managing Swangla/Pattani vocabulary.
-
-    Supports both the canonical Phase 1 JSON store (``data/dictionary.json``)
-    and the indexed SQLite + FTS5 backend (``data/swangla.db``) for 400K+ scale.
-    """
+    """Ergonomic entry point for querying and managing Swangla/Pattani vocabulary."""
 
     def __init__(
         self,
