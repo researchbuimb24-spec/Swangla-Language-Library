@@ -1,0 +1,7 @@
+{
+  "metadata": {
+    "description": "Isolated staging file for ai_suggested entries. Zero entries are included in this research-based release. Entries here must NEVER be automatically promoted to documented or community_verified.",
+    "allowed_status": "ai_suggested"
+  },
+  "entries": []
+}

@@ -1,0 +1,97 @@
+{
+  "metadata": {
+    "count": 8,
+    "source_id": "lsi-1909-v3p1",
+    "license": "Public Domain"
+  },
+  "entries": [
+    {
+      "id": "PHR-LSI-001",
+      "native_text": "Hvoi",
+      "english_translation": "Yes",
+      "hindi_translation": null,
+      "devanagari": null,
+      "variety_scope": "general_manchati_pattani",
+      "source_id": "lsi-1909-v3p1",
+      "source_locator": "Vol. III, Part I, p. 544, item 98",
+      "verification_status": "sourced_unverified"
+    },
+    {
+      "id": "PHR-LSI-002",
+      "native_text": "Ma shut’",
+      "english_translation": "No",
+      "hindi_translation": null,
+      "devanagari": null,
+      "variety_scope": "general_manchati_pattani",
+      "source_id": "lsi-1909-v3p1",
+      "source_locator": "Vol. III, Part I, p. 544, item 99",
+      "verification_status": "sourced_unverified"
+    },
+    {
+      "id": "PHR-LSI-003",
+      "native_text": "Hai hai",
+      "english_translation": "Alas",
+      "hindi_translation": null,
+      "devanagari": null,
+      "variety_scope": "general_manchati_pattani",
+      "source_id": "lsi-1909-v3p1",
+      "source_locator": "Vol. III, Part I, p. 544, item 100",
+      "verification_status": "sourced_unverified"
+    },
+    {
+      "id": "PHR-LSI-004",
+      "native_text": "Il-a",
+      "english_translation": "Go (imperative)",
+      "hindi_translation": null,
+      "devanagari": null,
+      "variety_scope": "general_manchati_pattani",
+      "source_id": "lsi-1909-v3p1",
+      "source_locator": "Vol. III, Part I, p. 564, item 217",
+      "verification_status": "sourced_unverified"
+    },
+    {
+      "id": "PHR-LSI-005",
+      "native_text": "Gyeu tu-i jo.",
+      "english_translation": "Walk before me.",
+      "hindi_translation": null,
+      "devanagari": null,
+      "variety_scope": "general_manchati_pattani",
+      "source_id": "lsi-1909-v3p1",
+      "source_locator": "Vol. III, Part I, p. 564, item 238",
+      "verification_status": "sourced_unverified"
+    },
+    {
+      "id": "PHR-LSI-006",
+      "native_text": "Khuang-dzi ti hutu.",
+      "english_translation": "Draw water from the well.",
+      "hindi_translation": null,
+      "devanagari": null,
+      "variety_scope": "general_manchati_pattani",
+      "source_id": "lsi-1909-v3p1",
+      "source_locator": "Vol. III, Part I, p. 564, item 237",
+      "verification_status": "sourced_unverified"
+    },
+    {
+      "id": "PHR-LSI-007",
+      "native_text": "Di ṭangga do-bi rāu.",
+      "english_translation": "Give this rupee to him.",
+      "hindi_translation": null,
+      "devanagari": null,
+      "variety_scope": "general_manchati_pattani",
+      "source_id": "lsi-1909-v3p1",
+      "source_locator": "Vol. III, Part I, p. 564, item 234",
+      "verification_status": "sourced_unverified"
+    },
+    {
+      "id": "PHR-LSI-008",
+      "native_text": "Nagairrau haṭwāṇi-u dor-tsi",
+      "english_translation": "From a shopkeeper of the village.",
+      "hindi_translation": null,
+      "devanagari": null,
+      "variety_scope": "general_manchati_pattani",
+      "source_id": "lsi-1909-v3p1",
+      "source_locator": "Vol. III, Part I, p. 564, item 241",
+      "verification_status": "sourced_unverified"
+    }
+  ]
+}

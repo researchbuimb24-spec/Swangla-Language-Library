@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "glottocode": "patt1248",
+    "iso639_3": "lae",
+    "status": "no_single_standardized_native_script"
+  },
+  "historical_and_current_conventions": [
+    {
+      "system": "Oral tradition",
+      "status": "attested",
+      "description": "Primary transmission of Pattani / Manchad has historically been oral across village households.",
+      "source_id": "glottolog-5.4"
+    },
+    {
+      "system": "Roman academic transliteration (LSI 1909)",
+      "status": "historical_attested",
+      "description": "Grierson & Konow (1909) use colonial diacritic Romanization (e.g. ā, ī, ū, ṭ, ṛ, ṇ), superscript epenthetic vowels (tᵘrui, Kukᵘri, Pᵉya), and trailing apostrophe for half-pronounced final consonants (tot’, shut’).",
+      "source_id": "lsi-1909-v3p1"
+    },
+    {
+      "system": "Devanagari script",
+      "status": "proposed_or_informal_needs_community_validation",
+      "description": "Commonly used informally by literate speakers in Himachal Pradesh because Hindi is used in education. Exact encoding of breathy-voiced sonorants (l̤, m̤, n̤, r̤, ɽ̤), central vowels, and half-pronounced finals is NOT standardized.",
+      "source_id": null
+    },
+    {
+      "system": "IPA (PHOIBLE 2.0 RA 1778)",
+      "status": "attested_linguistic_representation",
+      "description": "44-segment phonemic inventory (38 consonants, 6 vowels) compiled from Ramaswami citing D. D. Sharma (1982).",
+      "source_id": "phoible-2.0-ra1778"
+    }
+  ],
+  "uncertain_conventions": [
+    "Vowel length contrasts: LSI (1909) marks macrons (ā, ī, ū, ē), while PHOIBLE RA 1778 lists 6 basic vowel qualities without separate long-vowel phonemes.",
+    "Tone / pitch accent: LSI (1909, p. 454) explicitly notes 'We have no information about the existence of tones and about the accent.'",
+    "Devanagari conventions for breathy sonorants (mh/nh/rh/lh/ṛh) require Swangla community review.",
+    "Word boundaries & hyphenation of case/verbal suffixes vary across published sources."
+  ]
+}

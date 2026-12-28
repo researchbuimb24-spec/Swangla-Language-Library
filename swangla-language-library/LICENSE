@@ -1,0 +1,33 @@
+MIT License (Source Code Only)
+
+Copyright (c) 2026 Swangla Language Library contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the software code in this repository and associated code documentation
+files (the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to permit
+persons to whom the Software is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+DATA LICENSING NOTICE:
+Linguistic data files under `data/` are NOT covered by the MIT license above.
+Each datum carries its own `source_id` referencing `sources.json`, which records
+the governing license or public-domain status:
+- `lsi-1909-v3p1`: Public Domain (published 1909; Calcutta: Superintendent
+  Government Printing, India).
+- `glottolog-5.4`, `wals-online-ptt`, `grambank-patt1248`: CC BY 4.0.
+- `phoible-2.0-ra1778`: CC BY-SA 3.0 Unported.

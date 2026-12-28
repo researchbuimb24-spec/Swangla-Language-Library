@@ -1,0 +1,72 @@
+{
+  "metadata": {
+    "sources": [
+      "phoible-2.0-ra1778",
+      "lsi-1909-v3p1"
+    ],
+    "license": "CC BY-SA 3.0 (PHOIBLE inventory notes) / Public Domain (LSI 1909 notes)"
+  },
+  "sections": [
+    {
+      "topic": "Vowels (6 documented qualities in PHOIBLE RA 1778)",
+      "segments": [
+        "i",
+        "e",
+        "ə",
+        "ɑ",
+        "o",
+        "u"
+      ],
+      "notes": "LSI (1909, p. 453) notes frequent interchange between o and u (e.g., kano/kanu, gye-u/gyi-u) and dropping of short final vowels."
+    },
+    {
+      "topic": "Aspiration distinctions",
+      "segments": [
+        "p/pʰ",
+        "t̪/t̪ʰ",
+        "ʈ/ʈʰ",
+        "k/kʰ",
+        "ts/tsʰ",
+        "cç/cçʰ"
+      ],
+      "notes": "PHOIBLE RA 1778 lists voiceless aspirated vs. unaspirated stops and affricates. LSI (1909, p. 453) observes that voiced aspirates appear mainly in loanwords (e.g., ghar-bār)."
+    },
+    {
+      "topic": "Breathy-voiced sonorants",
+      "segments": [
+        "m̤",
+        "n̤",
+        "r̤",
+        "l̤",
+        "ɽ̤"
+      ],
+      "notes": "Distinctive feature attested in PHOIBLE 2.0 (RA 1778). Exact acoustic and community spelling details require audio fieldwork."
+    },
+    {
+      "topic": "Dental vs. retroflex contrast",
+      "segments": [
+        "t̪/ʈ",
+        "t̪ʰ/ʈʰ",
+        "d̪/ɖ",
+        "n/ɳ",
+        "l/ɭ",
+        "r/ɽ"
+      ],
+      "notes": "Clearly attested in PHOIBLE RA 1778 and reflected in LSI 1909 underdots (ṭ, ṛ, ṇ)."
+    },
+    {
+      "topic": "Final consonants & clusters",
+      "segments": [
+        "tot’",
+        "shut’",
+        "tᵘrui"
+      ],
+      "notes": "LSI (1909, pp. 453-454) reports that final consonants such as in tot’ ('is') are 'only half pronounced', and notes epenthetic u in t-u-rui ('six')."
+    },
+    {
+      "topic": "Tone & stress (unresolved)",
+      "segments": [],
+      "notes": "LSI (1909, p. 454) explicitly records no information on tone or accent. Do not assume tonal contrasts without primary acoustic documentation."
+    }
+  ]
+}

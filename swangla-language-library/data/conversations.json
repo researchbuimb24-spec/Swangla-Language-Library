@@ -1,0 +1,17 @@
+{
+  "metadata": {
+    "count": 0,
+    "schema_fields": [
+      "id",
+      "title",
+      "category",
+      "variety_scope",
+      "source_id",
+      "source_locator",
+      "verification_status",
+      "turns[speaker,native_text,roman_transliteration,devanagari,english_translation,hindi_translation]"
+    ],
+    "note": "No multi-turn everyday conversations were present in open/public-domain primary sources inspected for this release. Left empty pending community fieldwork — no synthetic dialogues fabricated."
+  },
+  "entries": []
+}

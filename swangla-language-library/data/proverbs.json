@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "count": 0,
+    "schema_fields": [
+      "id",
+      "native_text",
+      "roman_transliteration",
+      "devanagari",
+      "literal_translation",
+      "meaning",
+      "hindi_translation",
+      "variety_scope",
+      "source_id",
+      "source_locator",
+      "verification_status"
+    ],
+    "note": "No verified proverbs were present in open/public-domain primary sources inspected for this release. Left empty pending community contributions."
+  },
+  "entries": []
+}

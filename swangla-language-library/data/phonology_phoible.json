@@ -1,0 +1,324 @@
+{
+  "metadata": {
+    "source_id": "phoible-2.0-ra1778",
+    "license": "CC BY-SA 3.0 Unported",
+    "url": "https://phoible.org/inventories/view/1778",
+    "inventory_id": "p1778b",
+    "phoible_source_code": "ra",
+    "contributor": "Ramaswami, N. (citing D. D. Sharma 1982)",
+    "language_name_in_source": "Pat̩t̩an̩i",
+    "glottocode": "patt1248",
+    "iso639_3": "lae",
+    "segment_count": 44
+  },
+  "segments": [
+    {
+      "phoneme": "b",
+      "glyph_id": "0062",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "cç",
+      "glyph_id": "0063+00E7",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "cçʰ",
+      "glyph_id": "0063+00E7+02B0",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "dz",
+      "glyph_id": "0064+007A",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "d̪",
+      "glyph_id": "0064+032A",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "j",
+      "glyph_id": "006A",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "k",
+      "glyph_id": "006B",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "kʰ",
+      "glyph_id": "006B+02B0",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "l",
+      "glyph_id": "006C",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "l̤",
+      "glyph_id": "006C+0324",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "m",
+      "glyph_id": "006D",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "m̤",
+      "glyph_id": "006D+0324",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "n",
+      "glyph_id": "006E",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "n̤",
+      "glyph_id": "006E+0324",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "p",
+      "glyph_id": "0070",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "pʰ",
+      "glyph_id": "0070+02B0",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "r",
+      "glyph_id": "0072",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "r̤",
+      "glyph_id": "0072+0324",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "s",
+      "glyph_id": "0073",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "ts",
+      "glyph_id": "0074+0073",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "tsʰ",
+      "glyph_id": "0074+0073+02B0",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "t̪",
+      "glyph_id": "0074+032A",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "t̪ʰ",
+      "glyph_id": "0074+032A+02B0",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "w",
+      "glyph_id": "0077",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "z",
+      "glyph_id": "007A",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "ç",
+      "glyph_id": "00E7",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "ŋ",
+      "glyph_id": "014B",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "ɖ",
+      "glyph_id": "0256",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "ɟʝ",
+      "glyph_id": "025F+029D",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "ɡ",
+      "glyph_id": "0261",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "ɭ",
+      "glyph_id": "026D",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "ɲ",
+      "glyph_id": "0272",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "ɳ",
+      "glyph_id": "0273",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "ɽ",
+      "glyph_id": "027D",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "ɽ̤",
+      "glyph_id": "027D+0324",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "ʂ",
+      "glyph_id": "0282",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "ʈ",
+      "glyph_id": "0288",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "ʈʰ",
+      "glyph_id": "0288+02B0",
+      "segment_class": "consonant",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "e",
+      "glyph_id": "0065",
+      "segment_class": "vowel",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "i",
+      "glyph_id": "0069",
+      "segment_class": "vowel",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "o",
+      "glyph_id": "006F",
+      "segment_class": "vowel",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "u",
+      "glyph_id": "0075",
+      "segment_class": "vowel",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "ɑ",
+      "glyph_id": "0251",
+      "segment_class": "vowel",
+      "marginal": null,
+      "allophones": null
+    },
+    {
+      "phoneme": "ə",
+      "glyph_id": "0259",
+      "segment_class": "vowel",
+      "marginal": null,
+      "allophones": null
+    }
+  ]
+}

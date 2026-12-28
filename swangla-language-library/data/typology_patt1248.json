@@ -1,0 +1,1581 @@
+{
+  "metadata": {
+    "glottocode": "patt1248",
+    "iso639_3": "lae",
+    "wals_code": "ptt",
+    "wals_source_id": "wals-online-ptt",
+    "wals_license": "CC BY 4.0",
+    "grambank_source_id": "grambank-patt1248",
+    "grambank_license": "CC BY 4.0",
+    "wals_count": 33,
+    "grambank_total": 195,
+    "grambank_coded": 172
+  },
+  "wals": [
+    {
+      "parameter_id": "9A",
+      "parameter": "The Velar Nasal",
+      "value": "Initial velar nasal",
+      "source": "Sharma-1989b[29]"
+    },
+    {
+      "parameter_id": "33A",
+      "parameter": "Coding of Nominal Plurality",
+      "value": "Plural suffix",
+      "source": "Sharma-1982a[111]"
+    },
+    {
+      "parameter_id": "34A",
+      "parameter": "Occurrence of Nominal Plurality",
+      "value": "All nouns, always obligatory",
+      "source": "Sharma-1989b[48-9]"
+    },
+    {
+      "parameter_id": "51A",
+      "parameter": "Position of Case Affixes",
+      "value": "Case suffixes",
+      "source": "Sharma-1982a[111]"
+    },
+    {
+      "parameter_id": "81A",
+      "parameter": "Order of Subject, Object and Verb",
+      "value": "SOV",
+      "source": "Sharma-1982a[183];Sharma-2000[passim]"
+    },
+    {
+      "parameter_id": "82A",
+      "parameter": "Order of Subject and Verb",
+      "value": "SV",
+      "source": "Sharma-1982a[183];Sharma-2000[passim]"
+    },
+    {
+      "parameter_id": "83A",
+      "parameter": "Order of Object and Verb",
+      "value": "OV",
+      "source": "Sharma-1982a[183];Sharma-2000[passim]"
+    },
+    {
+      "parameter_id": "85A",
+      "parameter": "Order of Adposition and Noun Phrase",
+      "value": "Postpositions",
+      "source": "Sharma-1982a[121, passim]"
+    },
+    {
+      "parameter_id": "86A",
+      "parameter": "Order of Genitive and Noun",
+      "value": "Genitive-Noun",
+      "source": "Sharma-1982a[169-171]"
+    },
+    {
+      "parameter_id": "87A",
+      "parameter": "Order of Adjective and Noun",
+      "value": "Adjective-Noun",
+      "source": "Sharma-1989c[68];Sharma-1982a[131, 133, 170];Sharma-2000[passim]"
+    },
+    {
+      "parameter_id": "88A",
+      "parameter": "Order of Demonstrative and Noun",
+      "value": "Demonstrative-Noun",
+      "source": "Sharma-1989c[67, 69, 106];Sharma-1982a[131, 132, 133, 169, 170, passim];Sharma-2000[passim]"
+    },
+    {
+      "parameter_id": "89A",
+      "parameter": "Order of Numeral and Noun",
+      "value": "Numeral-Noun",
+      "source": "Sharma-1982a[131170];Sharma-2000[passim]"
+    },
+    {
+      "parameter_id": "90A",
+      "parameter": "Order of Relative Clause and Noun",
+      "value": "Noun-Relative clause",
+      "source": "Sharma-2000[passim]"
+    },
+    {
+      "parameter_id": "90C",
+      "parameter": "Postnominal relative clauses",
+      "value": "Noun-Relative clause (NRel) dominant",
+      "source": "Sharma-2000[passim]"
+    },
+    {
+      "parameter_id": "91A",
+      "parameter": "Order of Degree Word and Adjective",
+      "value": "Degree word-Adjective",
+      "source": "Sharma-1989c[68, 107];Sharma-2000[passim]"
+    },
+    {
+      "parameter_id": "92A",
+      "parameter": "Position of Polar Question Particles",
+      "value": "No question particle",
+      "source": "Sharma-2000[passim]"
+    },
+    {
+      "parameter_id": "95A",
+      "parameter": "Relationship between the Order of Object and Verb and the Order of Adposition and Noun Phrase",
+      "value": "OV and Postpositions",
+      "source": ""
+    },
+    {
+      "parameter_id": "96A",
+      "parameter": "Relationship between the Order of Object and Verb and the Order of Relative Clause and Noun",
+      "value": "OV and NRel",
+      "source": ""
+    },
+    {
+      "parameter_id": "97A",
+      "parameter": "Relationship between the Order of Object and Verb and the Order of Adjective and Noun",
+      "value": "OV and AdjN",
+      "source": ""
+    },
+    {
+      "parameter_id": "105A",
+      "parameter": "Ditransitive Constructions: The Verb 'Give'",
+      "value": "Indirect-object construction",
+      "source": "Sharma-1989b[51-2]"
+    },
+    {
+      "parameter_id": "112A",
+      "parameter": "Negative Morphemes",
+      "value": "Negative affix",
+      "source": "Sharma-2000[passim]"
+    },
+    {
+      "parameter_id": "116A",
+      "parameter": "Polar Questions",
+      "value": "Interrogative verb morphology",
+      "source": "Sharma-2000[passim]"
+    },
+    {
+      "parameter_id": "124A",
+      "parameter": "'Want' Complement Subjects",
+      "value": "Subject is left implicit",
+      "source": "Sharma-1989b[94]"
+    },
+    {
+      "parameter_id": "143A",
+      "parameter": "Order of Negative Morpheme and Verb",
+      "value": "[Neg-V]",
+      "source": "Sharma-1982a[164, 183];Sharma-2000[passim]"
+    },
+    {
+      "parameter_id": "143E",
+      "parameter": "Preverbal Negative Morphemes",
+      "value": "[Neg-V]",
+      "source": "Sharma-1982a[164, 183];Sharma-2000[passim]"
+    },
+    {
+      "parameter_id": "143F",
+      "parameter": "Postverbal Negative Morphemes",
+      "value": "None",
+      "source": "Sharma-1982a[164, 183];Sharma-2000[passim]"
+    },
+    {
+      "parameter_id": "143G",
+      "parameter": "Minor morphological means of signaling negation",
+      "value": "None",
+      "source": "Sharma-1982a[164, 183];Sharma-2000[passim]"
+    },
+    {
+      "parameter_id": "144A",
+      "parameter": "Position of Negative Word With Respect to Subject, Object, and Verb",
+      "value": "MorphNeg",
+      "source": "Sharma-1982a[164, 183];Sharma-2000[passim]"
+    },
+    {
+      "parameter_id": "144L",
+      "parameter": "The Position of Negative Morphemes in SOV Languages",
+      "value": "SO[Neg-V]",
+      "source": "Sharma-1982a[164, 183];Sharma-2000[passim]"
+    },
+    {
+      "parameter_id": "144P",
+      "parameter": "NegSOV Order",
+      "value": "No NegSOV",
+      "source": "Sharma-1982a[164, 183];Sharma-2000[passim]"
+    },
+    {
+      "parameter_id": "144Q",
+      "parameter": "SNegOV Order",
+      "value": "No SNegOV",
+      "source": "Sharma-1982a[164, 183];Sharma-2000[passim]"
+    },
+    {
+      "parameter_id": "144R",
+      "parameter": "SONegV Order",
+      "value": "Prefix&NoDoubleNeg",
+      "source": "Sharma-1982a[164, 183];Sharma-2000[passim]"
+    },
+    {
+      "parameter_id": "144S",
+      "parameter": "SOVNeg Order",
+      "value": "NoSOVNeg",
+      "source": "Sharma-1982a[164, 183];Sharma-2000[passim]"
+    }
+  ],
+  "grambank": [
+    {
+      "parameter_id": "GB020",
+      "parameter": "Are there definite or specific articles?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB021",
+      "parameter": "Do indefinite nominals commonly have indefinite articles?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB022",
+      "parameter": "Are there prenominal articles?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB023",
+      "parameter": "Are there postnominal articles?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB024",
+      "parameter": "What is the order of numeral and noun in the NP?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[132, 170]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB025",
+      "parameter": "What is the order of adnominal demonstrative and noun?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[131]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB026",
+      "parameter": "Can adnominal property words occur discontinuously?",
+      "value": "?",
+      "source": "g_Sharma_Pattani[131]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB027",
+      "parameter": "Are nominal conjunction and comitative expressed by different elements?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[123, 163]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB028",
+      "parameter": "Is there a distinction between inclusive and exclusive?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[127]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB030",
+      "parameter": "Is there a gender distinction in independent 3rd person pronouns?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[127]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB031",
+      "parameter": "Is there a dual or unit augmented form (in addition to plural or augmented) for all person categories in the pronoun system?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[127]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB035",
+      "parameter": "Are there three or more distance contrasts in demonstratives?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[131]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB036",
+      "parameter": "Do demonstratives show an elevation distinction?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[131]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB037",
+      "parameter": "Do demonstratives show a visible-nonvisible distinction?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[131]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB038",
+      "parameter": "Are there demonstrative classifiers?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[131]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB039",
+      "parameter": "Is there nonphonological allomorphy of noun number markers?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[111]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB041",
+      "parameter": "Are there several nouns (more than three) which are suppletive for number?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[103, 111]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB042",
+      "parameter": "Is there productive overt morphological singular marking on nouns?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[111]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB043",
+      "parameter": "Is there productive morphological dual marking on nouns?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[111]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB044",
+      "parameter": "Is there productive morphological plural marking on nouns?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[111]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB046",
+      "parameter": "Is there an associative plural marker for nouns?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[111]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB047",
+      "parameter": "Is there a productive morphological pattern for deriving an action/state noun from a verb?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[123]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB048",
+      "parameter": "Is there a productive morphological pattern for deriving an agent noun from a verb?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[123]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB049",
+      "parameter": "Is there a productive morphological pattern for deriving an object noun from a verb?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[123]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB051",
+      "parameter": "Is there a gender/noun class system where sex is a factor in class assignment?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[106]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB052",
+      "parameter": "Is there a gender/noun class system where shape is a factor in class assignment?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[106]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB053",
+      "parameter": "Is there a gender/noun class system where animacy is a factor in class assignment?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[106]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB054",
+      "parameter": "Is there a gender/noun class system where plant status is a factor in class assignment?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[106]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB057",
+      "parameter": "Are there numeral classifiers?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[132, 170]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB058",
+      "parameter": "Are there possessive classifiers?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[120, 131]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB059",
+      "parameter": "Is the adnominal possessive construction different for alienable and inalienable nouns?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[120, 131]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB065",
+      "parameter": "What is the pragmatically unmarked order of adnominal possessor noun and possessed noun?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[169]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB068",
+      "parameter": "Do core adjectives (defined semantically as property concepts such as value, shape, age, dimension) act like verbs in predicative position?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[131]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB069",
+      "parameter": "Do core adjectives (defined semantically as property concepts; value, shape, age, dimension) used attributively require the same morphological treatment as verbs?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[131]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB070",
+      "parameter": "Are there morphological cases for non-pronominal core arguments (i.e. S/A/P)?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[111]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB071",
+      "parameter": "Are there morphological cases for pronominal core arguments (i.e. S/A/P)?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[127]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB072",
+      "parameter": "Are there morphological cases for oblique non-pronominal NPs (i.e. not S/A/P)?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[117]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB073",
+      "parameter": "Are there morphological cases for independent oblique personal pronominal arguments (i.e. not S/A/P)?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[127]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB074",
+      "parameter": "Are there prepositions?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[121]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB075",
+      "parameter": "Are there postpositions?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[121]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB079",
+      "parameter": "Do verbs have prefixes/proclitics, other than those that only mark A, S or P (do include portmanteau: A & S + TAM)?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[145]",
+      "comment": "Pattani is almost exclusively a suffixing language, apart from one productive prefix : 'thə-', which is used to form the prohibitive."
+    },
+    {
+      "parameter_id": "GB080",
+      "parameter": "Do verbs have suffixes/enclitics, other than those that only mark A, S or P (do include portmanteau: A & S + TAM)?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[141]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB081",
+      "parameter": "Is there productive infixation in verbs?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[102]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB082",
+      "parameter": "Is there overt morphological marking of present tense on verbs?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[141]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB083",
+      "parameter": "Is there overt morphological marking on the verb dedicated to past tense?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[141]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB084",
+      "parameter": "Is there overt morphological marking on the verb dedicated to future tense?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[141]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB086",
+      "parameter": "Is a morphological distinction between perfective and imperfective aspect available on verbs?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[138, 173]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB089",
+      "parameter": "Can the S argument be indexed by a suffix/enclitic on the verb in the simple main clause?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[141, 184]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB090",
+      "parameter": "Can the S argument be indexed by a prefix/proclitic on the verb in the simple main clause?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[141, 184]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB091",
+      "parameter": "Can the A argument be indexed by a suffix/enclitic on the verb in the simple main clause?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[141, 184]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB092",
+      "parameter": "Can the A argument be indexed by a prefix/proclitic on the verb in the simple main clause?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[141, 184]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB093",
+      "parameter": "Can the P argument be indexed by a suffix/enclitic on the verb in the simple main clause?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[141, 184]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB094",
+      "parameter": "Can the P argument be indexed by a prefix/proclitic on the verb in the simple main clause?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[141, 184]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB095",
+      "parameter": "Are variations in marking strategies of core participants based on TAM distinctions?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[117, 141]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB096",
+      "parameter": "Are variations in marking strategies of core participants based on verb classes?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[117, 141]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB098",
+      "parameter": "Are variations in marking strategies of core participants based on person distinctions?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[117, 141]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB099",
+      "parameter": "Can verb stems alter according to the person of a core participant?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[103]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB103",
+      "parameter": "Is there a benefactive applicative marker on the verb (including indexing)?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[137]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB104",
+      "parameter": "Is there an instrumental applicative marker on the verb (including indexing)?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[137]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB105",
+      "parameter": "Can the recipient in a ditransitive construction be marked like the monotransitive patient?",
+      "value": "?",
+      "source": "g_Sharma_Pattani[117]",
+      "comment": "Sharma (1982:117) seems to provide a contradictory analysis; transitive objects are described as occurring in both the nominative and accusative case. The examples suggest that there is a perhaps a dative subject case framing when the subject takes the semantic role of experiencer, but this is unclear."
+    },
+    {
+      "parameter_id": "GB107",
+      "parameter": "Can standard negation be marked by an affix, clitic or modification of the verb?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[164]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB108",
+      "parameter": "Is there directional or locative morphological marking on verbs?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[137]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB109",
+      "parameter": "Is there verb suppletion for participant number?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[103]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB110",
+      "parameter": "Is there verb suppletion for tense or aspect?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[103]",
+      "comment": "There are three verbs - 'subi' (to be), 'suci' (to become), and 'təči' (to have/become) - which share the same root and conjugation when inflected in the future tense."
+    },
+    {
+      "parameter_id": "GB111",
+      "parameter": "Are there conjugation classes?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[141]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB113",
+      "parameter": "Are there verbal affixes or clitics that turn intransitive verbs into transitive ones?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[137]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB114",
+      "parameter": "Is there a phonologically bound reflexive marker on the verb?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[131]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB115",
+      "parameter": "Is there a phonologically bound reciprocal marker on the verb?",
+      "value": "?",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": "No mention"
+    },
+    {
+      "parameter_id": "GB116",
+      "parameter": "Do verbs classify the shape, size or consistency of absolutive arguments by means of incorporated nouns, verbal affixes or suppletive verb stems?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB117",
+      "parameter": "Is there a copula for predicate nominals?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[152, 171]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB118",
+      "parameter": "Are there serial verb constructions?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[187]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB119",
+      "parameter": "Can mood be marked by an inflecting word (\"auxiliary verb\")?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[140, 145]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB120",
+      "parameter": "Can aspect be marked by an inflecting word (\"auxiliary verb\")?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[138, 173]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB121",
+      "parameter": "Can tense be marked by an inflecting word (\"auxiliary verb\")?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[141]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB122",
+      "parameter": "Is verb compounding a regular process?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[175]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB123",
+      "parameter": "Are there verb-adjunct (aka light-verb) constructions?",
+      "value": "?",
+      "source": "g_Sharma_Pattani[175]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB124",
+      "parameter": "Is incorporation of nouns into verbs a productive intransitivizing process?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB126",
+      "parameter": "Is there an existential verb?",
+      "value": "?",
+      "source": "g_Sharma_Pattani[172]",
+      "comment": "Other than the verb 'subi' (to be), another verb 'təči' is glossed as 'to be, to have, to want, to place' by Sharma (1982:172), but it is only referred to with regard to its use as an auxiliary."
+    },
+    {
+      "parameter_id": "GB127",
+      "parameter": "Are different posture verbs used obligatorily depending on an inanimate locatum's shape or position (e.g. 'to lie' vs. 'to stand')?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB129",
+      "parameter": "Is there a notably small number, i.e. about 100 or less, of verb roots in the language?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB130",
+      "parameter": "What is the pragmatically unmarked order of S and V in intransitive clauses?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[182]",
+      "comment": "The most common constituent order is verb final, but positioning is in general extremely free."
+    },
+    {
+      "parameter_id": "GB131",
+      "parameter": "Is a pragmatically unmarked constituent order verb-initial for transitive clauses?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[182]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB132",
+      "parameter": "Is a pragmatically unmarked constituent order verb-medial for transitive clauses?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[182]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB133",
+      "parameter": "Is a pragmatically unmarked constituent order verb-final for transitive clauses?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[182]",
+      "comment": "The most common constituent order is verb final, but positioning is in general extremely free."
+    },
+    {
+      "parameter_id": "GB134",
+      "parameter": "Is the order of constituents the same in main and subordinate clauses?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[182, 187]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB135",
+      "parameter": "Do clausal objects usually occur in the same position as nominal objects?",
+      "value": "?",
+      "source": "g_Sharma_Pattani[184]",
+      "comment": "No mention of clausal objects"
+    },
+    {
+      "parameter_id": "GB136",
+      "parameter": "Is the order of core argument (i.e. S/A/P) constituents fixed?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[182]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB137",
+      "parameter": "Can standard negation be marked clause-finally?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[164]",
+      "comment": "The negative particle 'ma' is most commonly placed immediately beore the constituent to be negated. "
+    },
+    {
+      "parameter_id": "GB138",
+      "parameter": "Can standard negation be marked clause-initially?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[164]",
+      "comment": "The negative particle 'ma' is most commonly placed immediately beore the constituent to be negated."
+    },
+    {
+      "parameter_id": "GB139",
+      "parameter": "Is there a difference between imperative (prohibitive) and declarative negation constructions?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[164]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB140",
+      "parameter": "Is verbal predication marked by the same negator as all of the following types of predication: locational, existential and nominal?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[164]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB146",
+      "parameter": "Is there a morpho-syntactic distinction between predicates expressing controlled versus uncontrolled events or states?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": "No mention"
+    },
+    {
+      "parameter_id": "GB147",
+      "parameter": "Is there a morphological passive marked on the lexical verb?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[108]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB148",
+      "parameter": "Is there a morphological antipassive marked on the lexical verb?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[108]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB149",
+      "parameter": "Is there a morphologically marked inverse on verbs?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[137]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB150",
+      "parameter": "Is there clause chaining?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[187]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB151",
+      "parameter": "Is there an overt verb marker dedicated to signalling coreference or noncoreference between the subject of one clause and an argument of an adjacent clause (\"switch reference\")?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB152",
+      "parameter": "Is there a morphologically marked distinction between simultaneous and sequential clauses?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[149]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB155",
+      "parameter": "Are causatives formed by affixes or clitics on verbs?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[138]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB156",
+      "parameter": "Is there a causative construction involving an element that is unmistakably grammaticalized from a verb for 'to say'?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[138]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB158",
+      "parameter": "Are verbs reduplicated?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[103, 126]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB159",
+      "parameter": "Are nouns reduplicated?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[103, 126]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB160",
+      "parameter": "Are elements apart from verbs or nouns reduplicated?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[103, 126]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB165",
+      "parameter": "Is there productive morphological trial marking on nouns?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[111]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB166",
+      "parameter": "Is there productive morphological paucal marking on nouns?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[111]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB167",
+      "parameter": "Is there a logophoric pronoun?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[127]",
+      "comment": "No mention"
+    },
+    {
+      "parameter_id": "GB170",
+      "parameter": "Can an adnominal property word agree with the noun in gender/noun class?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[131]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB171",
+      "parameter": "Can an adnominal demonstrative agree with the noun in gender/noun class?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[131]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB172",
+      "parameter": "Can an article agree with the noun in gender/noun class?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB177",
+      "parameter": "Can the verb carry a marker of animacy of argument, unrelated to any gender/noun class of the argument visible in the NP domain?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB184",
+      "parameter": "Can an adnominal property word agree with the noun in number?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[131]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB185",
+      "parameter": "Can an adnominal demonstrative agree with the noun in number?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[131]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB186",
+      "parameter": "Can an article agree with the noun in number?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB187",
+      "parameter": "Is there any productive diminutive marking on the noun (exclude marking by system of nominal classification only)?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": "No mention"
+    },
+    {
+      "parameter_id": "GB188",
+      "parameter": "Is there any productive augmentative marking on the noun (exclude marking by system of nominal classification only)?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": "No mention"
+    },
+    {
+      "parameter_id": "GB192",
+      "parameter": "Is there a gender system where a noun's phonological properties are a factor in class assignment?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[106]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB193",
+      "parameter": "What is the order of adnominal property word and noun?",
+      "value": "3",
+      "source": "g_Sharma_Pattani[131]",
+      "comment": "Sharma (1982:132) notes that adjectives may occur in any order, but all examples given precede the head noun."
+    },
+    {
+      "parameter_id": "GB196",
+      "parameter": "Is there a male/female distinction in 2nd person independent pronouns?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[127]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB197",
+      "parameter": "Is there a male/female distinction in 1st person independent pronouns?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[127]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB198",
+      "parameter": "Can an adnominal numeral agree with the noun in gender/noun class?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[132]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB203",
+      "parameter": "What is the order of the adnominal collective universal quantifier ('all') and the noun?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[131, 170]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB204",
+      "parameter": "Do collective ('all') and distributive ('every') universal quantifiers differ in their forms or their syntactic positions?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[131]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB250",
+      "parameter": "Can predicative possession be expressed with a transitive 'habeo' verb?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[121, 217]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB252",
+      "parameter": "Can predicative possession be expressed with an S-like possessum and a locative-coded possessor?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[121]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB253",
+      "parameter": "Can predicative possession be expressed with an S-like possessum and a dative-coded possessor?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[121]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB254",
+      "parameter": "Can predicative possession be expressed with an S-like possessum and a possessor that is coded like an adnominal possessor?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[121]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB256",
+      "parameter": "Can predicative possession be expressed with an S-like possessor and a possessum that is coded like a comitative argument?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[121]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB257",
+      "parameter": "Can polar interrogation be marked by intonation only?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[189]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB260",
+      "parameter": "Can polar interrogation be indicated by a special word order?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[189]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB262",
+      "parameter": "Is there a clause-initial polar interrogative particle?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[189]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB263",
+      "parameter": "Is there a clause-final polar interrogative particle?",
+      "value": "?",
+      "source": "g_Sharma_Pattani[189]",
+      "comment": "There are two clause-final interrogative markers, 'a' and 'da'. Unclear from Sharma (1982:189) whether these are particles, or enclitics."
+    },
+    {
+      "parameter_id": "GB264",
+      "parameter": "Is there a polar interrogative particle that most commonly occurs neither clause-initially nor clause-finally?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[189]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB265",
+      "parameter": "Is there a comparative construction that includes a form that elsewhere means 'surpass, exceed'?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[119, 132]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB266",
+      "parameter": "Is there a comparative construction that employs a marker of the standard which elsewhere has a locational meaning?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[119, 132]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB270",
+      "parameter": "Can comparatives be expressed using two conjoined clauses?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[119, 132]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB273",
+      "parameter": "Is there a comparative construction with a standard marker that elsewhere has neither a locational meaning nor a 'surpass/exceed' meaning?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[119, 132]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB275",
+      "parameter": "Is there a bound comparative degree marker on the property word in a comparative construction?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[132]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB276",
+      "parameter": "Is there a non-bound comparative degree marker modifying the property word in a comparative construction?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[132]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB285",
+      "parameter": "Can polar interrogation be marked by a question particle and verbal morphology?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[189]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB286",
+      "parameter": "Can polar interrogation be indicated by overt verbal morphology only?",
+      "value": "?",
+      "source": "g_Sharma_Pattani[189]",
+      "comment": "There are two clause-final interrogative markers, 'a' and 'da'. Unclear from Sharma (1982:189) whether these are particles, or enclitics."
+    },
+    {
+      "parameter_id": "GB291",
+      "parameter": "Can polar interrogation be marked by tone?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[189]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB296",
+      "parameter": "Is there a phonologically or morphosyntactically definable class of ideophones that includes ideophones depicting imagery beyond sound?",
+      "value": "?",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": "No mention"
+    },
+    {
+      "parameter_id": "GB297",
+      "parameter": "Can polar interrogation be indicated by a V-not-V construction?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[189]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB298",
+      "parameter": "Can standard negation be marked by an inflecting word (\"auxiliary verb\")?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[164]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB299",
+      "parameter": "Can standard negation be marked by a non-inflecting word (\"auxiliary particle\")?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[164]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB300",
+      "parameter": "Does the verb for 'give' have suppletive verb forms?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[60, 96-99, 143]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB301",
+      "parameter": "Is there an inclusory construction?",
+      "value": "?",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB302",
+      "parameter": "Is there a phonologically free passive marker (\"particle\" or \"auxiliary\")?",
+      "value": "?",
+      "source": "g_Sharma_Pattani[109]",
+      "comment": "A passive phrase may be constructed by placing the subject in the genitive case and following it with an agentive postposition 'butte'. However, the examples given in Sharma (1982:109) show no change in valency, being intransitive the first place; it is unclear whether the construction may also be used with a transitive verb."
+    },
+    {
+      "parameter_id": "GB303",
+      "parameter": "Is there a phonologically free antipassive marker (\"particle\" or \"auxiliary\")?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[188]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB304",
+      "parameter": "Can the agent be expressed overtly in a passive clause?",
+      "value": "?",
+      "source": "g_Sharma_Pattani[109]",
+      "comment": "A passive phrase may be constructed by placing the subject in the genitive case and following it with an agentive postposition 'butte'. However, the examples given in Sharma (1982:109) show no change in valency, being intransitive the first place; it is unclear whether the construction may also be used with a transitive verb."
+    },
+    {
+      "parameter_id": "GB305",
+      "parameter": "Is there a phonologically independent reflexive pronoun?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[127]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB306",
+      "parameter": "Is there a phonologically independent non-bipartite reciprocal pronoun?",
+      "value": "?",
+      "source": "g_Sharma_Pattani[127]",
+      "comment": "No mention"
+    },
+    {
+      "parameter_id": "GB309",
+      "parameter": "Are there multiple past or multiple future tenses, distinguishing distance from Time of Reference?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[141]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB312",
+      "parameter": "Is there overt morphological marking on the verb dedicated to mood?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[140, 145]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB313",
+      "parameter": "Are there special adnominal possessive pronouns that are not formed by an otherwise regular process?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[111, 127]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB314",
+      "parameter": "Can augmentative meaning be expressed productively by a shift of gender/noun class?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[106]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB315",
+      "parameter": "Can diminutive meaning be expressed productively by a shift of gender/noun class?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[106]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB316",
+      "parameter": "Is singular number regularly marked in the noun phrase by a dedicated phonologically free element?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[111]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB317",
+      "parameter": "Is dual number regularly marked in the noun phrase by a dedicated phonologically free element?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[111]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB318",
+      "parameter": "Is plural number regularly marked in the noun phrase by a dedicated phonologically free element?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[111]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB319",
+      "parameter": "Is trial number regularly marked in the noun phrase by a dedicated phonologically free element?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[111]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB320",
+      "parameter": "Is paucal number regularly marked in the noun phrase by a dedicated phonologically free element?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[111]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB321",
+      "parameter": "Is there a large class of nouns whose gender/noun class is not phonologically or semantically predictable?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[106]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB322",
+      "parameter": "Is there grammatical marking of direct evidence (perceived with the senses)?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": "No mention"
+    },
+    {
+      "parameter_id": "GB323",
+      "parameter": "Is there grammatical marking of indirect evidence (hearsay, inference, etc.)?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": "No mention"
+    },
+    {
+      "parameter_id": "GB324",
+      "parameter": "Is there an interrogative verb for content interrogatives (who?, what?, etc.)?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[148, 162]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB325",
+      "parameter": "Is there a count/mass distinction in interrogative quantifiers?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[132]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB326",
+      "parameter": "Do (nominal) content interrogatives normally or frequently occur in situ?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[148]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB327",
+      "parameter": "Can the relative clause follow the noun?",
+      "value": "?",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": "No mention"
+    },
+    {
+      "parameter_id": "GB328",
+      "parameter": "Can the relative clause precede the noun?",
+      "value": "?",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": "No mention"
+    },
+    {
+      "parameter_id": "GB329",
+      "parameter": "Are there internally-headed relative clauses?",
+      "value": "?",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": "No mention"
+    },
+    {
+      "parameter_id": "GB330",
+      "parameter": "Are there correlative relative clauses?",
+      "value": "?",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": "No mention"
+    },
+    {
+      "parameter_id": "GB331",
+      "parameter": "Are there non-adjacent relative clauses?",
+      "value": "?",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": "No mention"
+    },
+    {
+      "parameter_id": "GB333",
+      "parameter": "Is there a decimal numeral system?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[132, 170]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB334",
+      "parameter": "Is there synchronic evidence for any element of a quinary numeral system?",
+      "value": "?",
+      "source": "g_Sharma_Pattani[132, 170]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB335",
+      "parameter": "Is there synchronic evidence for any element of a vigesimal numeral system?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[132, 170]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB336",
+      "parameter": "Is there a body-part tallying system?",
+      "value": "?",
+      "source": "g_Sharma_Pattani[132, 170]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB400",
+      "parameter": "Are all person categories neutralized in some voice, tense, aspect, mood and/or negation?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[109]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB401",
+      "parameter": "Is there a class of patient-labile verbs?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[137]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB402",
+      "parameter": "Does the verb for 'see' have suppletive verb forms?",
+      "value": "?",
+      "source": "g_Sharma_Pattani[90, 97, 151]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB403",
+      "parameter": "Does the verb for 'come' have suppletive verb forms?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[28, 146, 149, 151]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB408",
+      "parameter": "Is there any accusative alignment of flagging?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[117]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB409",
+      "parameter": "Is there any ergative alignment of flagging?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[117]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB410",
+      "parameter": "Is there any neutral alignment of flagging?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[117]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB415",
+      "parameter": "Is there a politeness distinction in 2nd person forms?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[127]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB421",
+      "parameter": "Is there a preposed complementizer in complements of verbs of thinking and/or knowing?",
+      "value": "?",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": "No mention"
+    },
+    {
+      "parameter_id": "GB422",
+      "parameter": "Is there a postposed complementizer in complements of verbs of thinking and/or knowing?",
+      "value": "?",
+      "source": "g_Sharma_Pattani[1-224]",
+      "comment": "No mention"
+    },
+    {
+      "parameter_id": "GB430",
+      "parameter": "Can adnominal possession be marked by a prefix on the possessor?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[120, 131]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB431",
+      "parameter": "Can adnominal possession be marked by a prefix on the possessed noun?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[120, 131]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB432",
+      "parameter": "Can adnominal possession be marked by a suffix on the possessor?",
+      "value": "1",
+      "source": "g_Sharma_Pattani[120, 131]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB433",
+      "parameter": "Can adnominal possession be marked by a suffix on the possessed noun?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[120, 131]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB519",
+      "parameter": "Can mood be marked by a non-inflecting word (\"auxiliary particle\")?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[140, 145]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB520",
+      "parameter": "Can aspect be marked by a non-inflecting word (\"auxiliary particle\")?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[138, 173]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB521",
+      "parameter": "Can tense be marked by a non-inflecting word (\"auxiliary particle\")?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[141]",
+      "comment": ""
+    },
+    {
+      "parameter_id": "GB522",
+      "parameter": "Can the S or A argument be omitted from a pragmatically unmarked clause when the referent is inferrable from context (\"pro-drop\" or \"null anaphora\")?",
+      "value": "0",
+      "source": "g_Sharma_Pattani[184]",
+      "comment": ""
+    }
+  ]
+}
