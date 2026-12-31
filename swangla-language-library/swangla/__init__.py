@@ -1,4 +1,4 @@
-"""Swangla Language Python Library (v0.4.0).
+"""Swangla Language Python Library (v0.7.0).
 
 Scientifically responsible computational linguistics and digital language
 preservation library for the Swangla-associated variety of Pattani / Manchad

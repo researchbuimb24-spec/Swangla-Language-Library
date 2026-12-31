@@ -81,12 +81,16 @@ _PORTAL_HTML = """<!DOCTYPE html>
 
     <section id="submit-word">
       <h2>Vocabulary Submission</h2>
+      <p><span class="badge warn">Auth Required</span> Sign in on tab 1 before submitting.</p>
       <label for="w-spell">Original spelling *</label><input id="w-spell" required>
+      <label for="w-rom">Roman transliteration (optional)</label><input id="w-rom">
       <label for="w-var">Variety *</label>
       <select id="w-var"><option value="swangla_specific">swangla_specific</option><option value="general_manchati_pattani">general_manchati_pattani</option><option value="chamba_lahuli">chamba_lahuli</option></select>
       <label for="w-en">English meaning (optional)</label><input id="w-en">
       <label for="w-hi">Hindi meaning (optional)</label><input id="w-hi">
+      <label for="w-pos">Part of speech (optional)</label><input id="w-pos">
       <label for="w-vil">Village (optional)</label><input id="w-vil">
+      <label for="w-src">Source note (optional)</label><input id="w-src">
       <label><input id="w-consent" type="checkbox" style="width:auto"> Speaker consent granted *</label>
       <label><input id="w-attr" type="checkbox" style="width:auto"> Allow public name attribution (unchecked = anonymous)</label>
       <button class="primary" onclick="submitWord()">Submit Word</button>
@@ -96,10 +100,15 @@ _PORTAL_HTML = """<!DOCTYPE html>
 
     <section id="submit-sentence">
       <h2>Sentence Collection &amp; Submission</h2>
+      <p><span class="badge warn">Auth Required</span> Sign in on tab 1 before submitting.</p>
       <label for="s-text">Native-language sentence *</label><textarea id="s-text" rows="2"></textarea>
+      <label for="s-rom">Roman transliteration (optional)</label><input id="s-rom">
       <label for="s-var">Variety *</label>
       <select id="s-var"><option value="swangla_specific">swangla_specific</option><option value="general_manchati_pattani">general_manchati_pattani</option><option value="chamba_lahuli">chamba_lahuli</option></select>
       <label for="s-en">English translation (optional)</label><input id="s-en">
+      <label for="s-hi">Hindi translation (optional)</label><input id="s-hi">
+      <label for="s-vil">Village (optional)</label><input id="s-vil">
+      <label for="s-src">Source note (optional)</label><input id="s-src">
       <label><input id="s-consent" type="checkbox" style="width:auto"> Speaker consent granted *</label>
       <label><input id="s-attr" type="checkbox" style="width:auto"> Allow public name attribution</label>
       <button class="primary" onclick="submitSentence()">Submit Sentence</button>
@@ -129,9 +138,13 @@ _PORTAL_HTML = """<!DOCTYPE html>
       <h2>Reviewer Dashboard &amp; Review Management</h2>
       <button class="primary" onclick="loadJSON('/api/reviews/pending','rev-out')">Load Pending Reviews</button>
       <label for="r-id">Item ID</label><input id="r-id">
+      <label for="r-status">Target approval status</label>
+      <select id="r-status"><option value="community_verified">community_verified</option><option value="documented">documented</option></select>
       <label for="r-cmt">Reviewer comment</label><input id="r-cmt">
-      <button class="primary" onclick="reviewAction('approve')">Approve (community_verified)</button>
+      <button class="primary" onclick="reviewAction('approve')">Approve</button>
+      <button class="primary" onclick="reviewAction('correct')">Request Correction</button>
       <button class="primary" onclick="reviewAction('reject')">Reject</button>
+      <div class="msg" id="r-msg"></div>
       <pre id="rev-out"></pre>
     </section>
 
@@ -157,6 +170,7 @@ _PORTAL_HTML = """<!DOCTYPE html>
         document.querySelectorAll('nav button, section').forEach(el => el.classList.remove('active'));
         btn.classList.add('active');
         document.getElementById(btn.dataset.tab).classList.add('active');
+        if (btn.dataset.tab === 'dashboard') refreshStats();
       });
     });
     const hdrs = () => {
@@ -165,25 +179,49 @@ _PORTAL_HTML = """<!DOCTYPE html>
       if (CSRF_TOKEN) h['X-CSRF-Token'] = CSRF_TOKEN;
       return h;
     };
+    async function apiFetch(url, opts, outId, msgId) {
+      const outEl = outId ? document.getElementById(outId) : null;
+      const msgEl = msgId ? document.getElementById(msgId) : null;
+      try {
+        const r = await fetch(url, {credentials:'same-origin', ...opts});
+        const text = await r.text();
+        let data;
+        try { data = text ? JSON.parse(text) : {}; } catch { data = {raw: text}; }
+        if (msgEl) msgEl.textContent = r.ok ? '' : (data.error || `Request failed (${r.status})`);
+        if (outEl) outEl.textContent = JSON.stringify(data, null, 2);
+        return {ok: r.ok, status: r.status, data};
+      } catch (err) {
+        const message = err && err.message ? err.message : 'Network error';
+        if (msgEl) msgEl.textContent = message;
+        if (outEl) outEl.textContent = JSON.stringify({error: message}, null, 2);
+        return {ok: false, status: 0, data: {error: message}};
+      }
+    }
     async function loadJSON(url, outId) {
-      const r = await fetch(url, {headers: hdrs()});
-      document.getElementById(outId).textContent = JSON.stringify(await r.json(), null, 2);
+      await apiFetch(url, {headers: hdrs()}, outId);
+    }
+    async function refreshStats() {
+      const res = await apiFetch('/api/stats/summary', {headers: hdrs()});
+      if (!res.ok) return;
+      const d = res.data;
+      document.getElementById('dash-stats').innerHTML = `
+        <div class="stat"><div class="val">${d.historical_entries}</div><div>Historical Entries (LSI 1909)</div></div>
+        <div class="stat"><div class="val">${d.fieldwork_vocab_submissions}</div><div>New Vocab Submissions</div></div>
+        <div class="stat"><div class="val">${d.community_verified_entries}</div><div>Community-Verified Entries</div></div>`;
     }
     async function doLogin() {
-      const r = await fetch('/api/auth/login', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({
+      const res = await apiFetch('/api/auth/login', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({
         username: document.getElementById('l-user').value.trim(),
         password: document.getElementById('l-pass').value,
         use_cookie: true
-      })});
-      const d = await r.json();
-      if (r.ok) { SESSION_TOKEN = d.token; CSRF_TOKEN = d.csrf_token; document.getElementById('l-msg').textContent = ''; }
-      else { document.getElementById('l-msg').textContent = d.error || 'Login failed'; }
+      })}, null, 'l-msg');
+      const d = res.data;
+      if (res.ok) { SESSION_TOKEN = d.token; CSRF_TOKEN = d.csrf_token; }
       document.getElementById('l-out').textContent = JSON.stringify(d.user ? {user: d.user, expires_at: d.expires_at} : d, null, 2);
     }
     async function doLogout() {
-      const r = await fetch('/api/auth/logout', {method:'POST', headers:hdrs()});
+      await apiFetch('/api/auth/logout', {method:'POST', headers:hdrs()}, 'l-out', 'l-msg');
       SESSION_TOKEN = ''; CSRF_TOKEN = '';
-      document.getElementById('l-out').textContent = JSON.stringify(await r.json(), null, 2);
     }
     async function searchDict() {
       const q = encodeURIComponent(document.getElementById('dict-q').value);
@@ -194,52 +232,48 @@ _PORTAL_HTML = """<!DOCTYPE html>
       const sp = document.getElementById('w-spell').value.trim();
       const cn = document.getElementById('w-consent').checked;
       if (!sp || !cn) { document.getElementById('w-msg').textContent = 'Spelling and consent are required.'; return; }
-      document.getElementById('w-msg').textContent = '';
-      const r = await fetch('/api/submissions/word', {method:'POST', headers:hdrs(), body:JSON.stringify({
-        original_spelling: sp, variety_scope: document.getElementById('w-var').value,
+      await apiFetch('/api/submissions/word', {method:'POST', headers:hdrs(), body:JSON.stringify({
+        original_spelling: sp, roman_transliteration: document.getElementById('w-rom').value || null,
+        variety_scope: document.getElementById('w-var').value,
         english: document.getElementById('w-en').value || null, hindi: document.getElementById('w-hi').value || null,
-        village: document.getElementById('w-vil').value || null, consent_granted: cn,
+        pos: document.getElementById('w-pos').value || null, village: document.getElementById('w-vil').value || null,
+        source_note: document.getElementById('w-src').value || null, consent_granted: cn,
         public_attribution_allowed: document.getElementById('w-attr').checked
-      })});
-      document.getElementById('w-out').textContent = JSON.stringify(await r.json(), null, 2);
+      })}, 'w-out', 'w-msg');
     }
     async function submitSentence() {
       const tx = document.getElementById('s-text').value.trim();
       const cn = document.getElementById('s-consent').checked;
       if (!tx || !cn) { document.getElementById('s-msg').textContent = 'Sentence text and consent are required.'; return; }
-      document.getElementById('s-msg').textContent = '';
-      const r = await fetch('/api/submissions/sentence', {method:'POST', headers:hdrs(), body:JSON.stringify({
-        native_text: tx, variety_scope: document.getElementById('s-var').value,
-        english_translation: document.getElementById('s-en').value || null, consent_granted: cn,
+      await apiFetch('/api/submissions/sentence', {method:'POST', headers:hdrs(), body:JSON.stringify({
+        native_text: tx, roman_transliteration: document.getElementById('s-rom').value || null,
+        variety_scope: document.getElementById('s-var').value,
+        english_translation: document.getElementById('s-en').value || null,
+        hindi_translation: document.getElementById('s-hi').value || null,
+        village: document.getElementById('s-vil').value || null,
+        source_note: document.getElementById('s-src').value || null, consent_granted: cn,
         public_attribution_allowed: document.getElementById('s-attr').checked
-      })});
-      document.getElementById('s-out').textContent = JSON.stringify(await r.json(), null, 2);
+      })}, 's-out', 's-msg');
     }
     async function submitAudio() {
-      const r = await fetch('/api/submissions/audio', {method:'POST', headers:hdrs(), body:JSON.stringify({
+      await apiFetch('/api/submissions/audio', {method:'POST', headers:hdrs(), body:JSON.stringify({
         target_id: document.getElementById('a-tid').value.trim(), format: document.getElementById('a-fmt').value,
         quality_rating: document.getElementById('a-qual').value || null, consent_granted: document.getElementById('a-consent').checked,
         public_attribution_allowed: document.getElementById('a-attr').checked
-      })});
-      document.getElementById('a-out').textContent = JSON.stringify(await r.json(), null, 2);
+      })}, 'a-out');
     }
     async function reviewAction(action) {
-      const id = encodeURIComponent(document.getElementById('r-id').value.trim());
-      const r = await fetch(`/api/reviews/${id}`, {method:'POST', headers:hdrs(), body:JSON.stringify({
-        action, target_status: 'community_verified', comment: document.getElementById('r-cmt').value
-      })});
-      document.getElementById('rev-out').textContent = JSON.stringify(await r.json(), null, 2);
+      const rawId = document.getElementById('r-id').value.trim();
+      if (!rawId) { document.getElementById('r-msg').textContent = 'Item ID is required.'; return; }
+      const id = encodeURIComponent(rawId);
+      await apiFetch(`/api/reviews/${id}`, {method:'POST', headers:hdrs(), body:JSON.stringify({
+        action, target_status: document.getElementById('r-status').value, comment: document.getElementById('r-cmt').value
+      })}, 'rev-out', 'r-msg');
     }
     async function promoAction(url) {
-      const r = await fetch(url, {method:'POST', headers:hdrs(), body:JSON.stringify({item_id: document.getElementById('p-id').value.trim()})});
-      document.getElementById('p-out').textContent = JSON.stringify(await r.json(), null, 2);
+      await apiFetch(url, {method:'POST', headers:hdrs(), body:JSON.stringify({item_id: document.getElementById('p-id').value.trim()})}, 'p-out');
     }
-    fetch('/api/stats/summary').then(r=>r.json()).then(d=>{
-      document.getElementById('dash-stats').innerHTML = `
-        <div class="stat"><div class="val">${d.historical_entries}</div><div>Historical Entries (LSI 1909)</div></div>
-        <div class="stat"><div class="val">${d.fieldwork_vocab_submissions}</div><div>New Vocab Submissions</div></div>
-        <div class="stat"><div class="val">${d.community_verified_entries}</div><div>Community-Verified Entries</div></div>`;
-    });
+    refreshStats();
   </script>
 </body>
 </html>

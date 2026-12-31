@@ -16,6 +16,7 @@ from ..auth import (
 )
 from ..dictionary import DictionaryStore, search_entries
 from ..fieldwork import FieldworkError, FieldworkSessionManager, SentenceCollector, VocabularyCollector
+from ..fieldwork.fieldwork_session import default_fieldwork_db_path
 from ..integration import PromotionError, SubmissionPromoter
 from ..research import DialectComparator, VillageDialectResearch, generate_quality_report
 from ..speech import ASR_MODEL_STATUS, AudioLinkManager, PRONUNCIATION_SCORING_STATUS
@@ -81,6 +82,7 @@ class PortalApp:
         promotion_db_path: Path | str | None = None,
         audio_links: AudioLinkManager | None = None,
         archive_dir: Path | str | None = None,
+        corpus_dir: Path | str | None = None,
         rate_limiter: SlidingWindowRateLimiter | None = None,
         login_guard: LoginAttemptGuard | None = None,
         security_config: dict[str, Any] | None = None,
@@ -93,6 +95,7 @@ class PortalApp:
         self.promotion_db_path = promotion_db_path
         self.audio_links = audio_links or AudioLinkManager()
         self.archive_dir = archive_dir
+        self.corpus_dir = corpus_dir
         self.rate_limiter = rate_limiter or SlidingWindowRateLimiter(max_requests=120, window_seconds=60)
         self.login_guard = login_guard or LoginAttemptGuard(max_failures=5, lockout_seconds=300)
         self.security_config = security_config or load_security_config()
@@ -219,13 +222,25 @@ class PortalApp:
                 with UserRegistry(self.auth_db_path) as reg:
                     ok = Authenticator(reg).logout(token or "")
                 self._csrf_tokens.pop(token or "", None)
+                clear_flags = "Max-Age=0; HttpOnly; SameSite=Strict; Path=/"
+                if self.security_config.get("cookie_secure"):
+                    clear_flags += "; Secure"
+                extra_headers["Set-Cookie"] = f"swangla_session=; {clear_flags}"
                 return 200, "application/json", {"revoked": ok}
 
             if method == "GET" and path == "/api/stats/summary":
                 hist = DictionaryStore(self.dictionary_path).load()
-                with FieldworkSessionManager(self.fieldwork_db_path) as fw:
-                    fw_vocab = len(fw.list_vocab())
-                    fw_sents = len(fw.list_sentences())
+                fw_path = Path(self.fieldwork_db_path) if self.fieldwork_db_path else default_fieldwork_db_path()
+                if fw_path.exists():
+                    with FieldworkSessionManager(fw_path) as fw:
+                        vocab_list = fw.list_vocab()
+                        fw_vocab = len(vocab_list)
+                        fw_sents = len(fw.list_sentences())
+                        fw_verified = sum(1 for v in vocab_list if v.verification_status == "community_verified")
+                else:
+                    fw_vocab = 0
+                    fw_sents = 0
+                    fw_verified = 0
                 return 200, "application/json", {
                     "historical_entries": len(hist),
                     "historical_manchati_pattani": sum(1 for e in hist if e.variety_scope == "general_manchati_pattani"),
@@ -233,7 +248,7 @@ class PortalApp:
                     "fieldwork_vocab_submissions": fw_vocab,
                     "fieldwork_sentence_submissions": fw_sents,
                     "audio_metadata_submissions": len(self._audio_meta_submissions),
-                    "community_verified_entries": sum(1 for e in hist if e.verification_status == "community_verified"),
+                    "community_verified_entries": sum(1 for e in hist if e.verification_status == "community_verified") + fw_verified,
                     "asr_model_status": ASR_MODEL_STATUS,
                     "pronunciation_scoring_status": PRONUNCIATION_SCORING_STATUS,
                 }
@@ -260,20 +275,26 @@ class PortalApp:
             if method == "POST" and path == "/api/submissions/word":
                 with UserRegistry(self.auth_db_path) as reg:
                     user = self._authenticate(reg, method, headers, "submission.create")
-                sub = VocabularyCollector().create(
-                    original_spelling=str(data.get("original_spelling") or ""),
-                    variety_scope=str(data.get("variety_scope") or "unknown"),
-                    consent_granted=bool(data.get("consent_granted")),
-                    english=data.get("english"),
-                    hindi=data.get("hindi"),
-                    village=data.get("village"),
-                    pos=data.get("pos"),
-                    speaker_id=user["user_id"],
-                    contributor_display_name=user.get("display_name"),
-                    public_attribution_allowed=bool(data.get("public_attribution_allowed", False)),
-                    source_note=data.get("source_note"),
-                )
                 with FieldworkSessionManager(self.fieldwork_db_path) as fw:
+                    sub = VocabularyCollector().create(
+                        submission_id=fw.next_vocab_id(),
+                        original_spelling=str(data.get("original_spelling") or ""),
+                        variety_scope=str(data.get("variety_scope") or "unknown"),
+                        consent_granted=bool(data.get("consent_granted")),
+                        roman_transliteration=data.get("roman_transliteration"),
+                        devanagari=data.get("devanagari"),
+                        english=data.get("english"),
+                        hindi=data.get("hindi"),
+                        village=data.get("village"),
+                        pos=data.get("pos"),
+                        example_sentence=data.get("example_sentence"),
+                        example_translation=data.get("example_translation"),
+                        speaker_pronunciation=data.get("speaker_pronunciation"),
+                        speaker_id=user["user_id"],
+                        contributor_display_name=user.get("display_name"),
+                        public_attribution_allowed=bool(data.get("public_attribution_allowed", False)),
+                        source_note=data.get("source_note"),
+                    )
                     sid = fw.add_vocab(sub)
                 with ReviewQueue(self.review_db_path) as rq:
                     queued = rq.enqueue(item_id=sid, item_type="word", payload=sub.public_dict(), actor_id=user["user_id"])
@@ -282,19 +303,22 @@ class PortalApp:
             if method == "POST" and path == "/api/submissions/sentence":
                 with UserRegistry(self.auth_db_path) as reg:
                     user = self._authenticate(reg, method, headers, "submission.create")
-                sub = SentenceCollector().create(
-                    native_text=str(data.get("native_text") or ""),
-                    variety_scope=str(data.get("variety_scope") or "unknown"),
-                    consent_granted=bool(data.get("consent_granted")),
-                    english_translation=data.get("english_translation"),
-                    hindi_translation=data.get("hindi_translation"),
-                    village=data.get("village"),
-                    speaker_id=user["user_id"],
-                    contributor_display_name=user.get("display_name"),
-                    public_attribution_allowed=bool(data.get("public_attribution_allowed", False)),
-                    source_note=data.get("source_note"),
-                )
                 with FieldworkSessionManager(self.fieldwork_db_path) as fw:
+                    sub = SentenceCollector().create(
+                        submission_id=fw.next_sentence_id(),
+                        native_text=str(data.get("native_text") or ""),
+                        variety_scope=str(data.get("variety_scope") or "unknown"),
+                        consent_granted=bool(data.get("consent_granted")),
+                        roman_transliteration=data.get("roman_transliteration"),
+                        devanagari=data.get("devanagari"),
+                        english_translation=data.get("english_translation"),
+                        hindi_translation=data.get("hindi_translation"),
+                        village=data.get("village"),
+                        speaker_id=user["user_id"],
+                        contributor_display_name=user.get("display_name"),
+                        public_attribution_allowed=bool(data.get("public_attribution_allowed", False)),
+                        source_note=data.get("source_note"),
+                    )
                     sid = fw.add_sentence(sub)
                 with ReviewQueue(self.review_db_path) as rq:
                     queued = rq.enqueue(item_id=sid, item_type="sentence", payload=sub.public_dict(), actor_id=user["user_id"])
@@ -330,9 +354,14 @@ class PortalApp:
             if method == "GET" and path == "/api/submissions/mine":
                 with UserRegistry(self.auth_db_path) as reg:
                     user = self._authenticate(reg, method, headers)
-                with FieldworkSessionManager(self.fieldwork_db_path) as fw:
-                    vocab = [v.public_dict() for v in fw.list_vocab() if v.speaker_id == user["user_id"]]
-                    sents = [s.public_dict() for s in fw.list_sentences() if s.speaker_id == user["user_id"]]
+                fw_path = Path(self.fieldwork_db_path) if self.fieldwork_db_path else default_fieldwork_db_path()
+                if fw_path.exists():
+                    with FieldworkSessionManager(fw_path) as fw:
+                        vocab = [v.public_dict() for v in fw.list_vocab() if v.speaker_id == user["user_id"]]
+                        sents = [s.public_dict() for s in fw.list_sentences() if s.speaker_id == user["user_id"]]
+                else:
+                    vocab = []
+                    sents = []
                 return 200, "application/json", {"vocabulary": vocab, "sentences": sents}
 
             if method == "GET" and path == "/api/reviews/pending":
@@ -346,12 +375,13 @@ class PortalApp:
                 item_id = path.split("/api/reviews/", 1)[1]
                 action = str(data.get("action") or "")
                 target_status = str(data.get("target_status") or "community_verified")
+                needed_perm = "review.decide"
+                if action == "approve" and target_status == "community_verified":
+                    needed_perm = "review.community_verify"
+                elif action == "approve" and target_status == "documented":
+                    needed_perm = "review.mark_documented"
                 with UserRegistry(self.auth_db_path) as reg:
-                    user = self._authenticate(reg, method, headers, "review.decide")
-                    if action == "approve" and target_status == "community_verified":
-                        self._authenticate(reg, method, headers, "review.community_verify")
-                    elif action == "approve" and target_status == "documented":
-                        self._authenticate(reg, method, headers, "review.mark_documented")
+                    user = self._authenticate(reg, method, headers, needed_perm)
                 rev_reg = self._reviewer_registry_for(user)
                 with ReviewQueue(self.review_db_path, reviewers=rev_reg) as rq:
                     if action == "approve":
@@ -362,6 +392,12 @@ class PortalApp:
                         res = rq.request_correction(item_id, reviewer_id=user["user_id"], comment=str(data.get("comment") or ""))
                     else:
                         return 400, "application/json", {"error": "Invalid action", "code": "bad_request"}
+                    matched = [r for r in rq.list_all() if r["item_id"] == item_id]
+                if action == "approve" and matched:
+                    fw_path = Path(self.fieldwork_db_path) if self.fieldwork_db_path else default_fieldwork_db_path()
+                    if fw_path.exists():
+                        with FieldworkSessionManager(fw_path) as fw:
+                            fw.try_update_status(item_id, str(matched[0]["item_type"]), target_status)
                 return 200, "application/json", res
 
             if method == "POST" and path == "/api/promotions/preview":
@@ -372,6 +408,7 @@ class PortalApp:
                     dictionary_db_path=self.dictionary_db_path,
                     review_db_path=self.review_db_path,
                     promotion_db_path=self.promotion_db_path,
+                    corpus_dir=self.corpus_dir,
                 )
                 return 200, "application/json", promoter.preview(item_id, user=user)
 
@@ -383,6 +420,7 @@ class PortalApp:
                     dictionary_db_path=self.dictionary_db_path,
                     review_db_path=self.review_db_path,
                     promotion_db_path=self.promotion_db_path,
+                    corpus_dir=self.corpus_dir,
                 )
                 return 200, "application/json", promoter.promote(item_id, user=user)
 

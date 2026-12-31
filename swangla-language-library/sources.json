@@ -232,6 +232,18 @@
       "imported": false,
       "imported_scope": "None (searched; no dedicated Pattani/Manchad/Swangla entries returned).",
       "notes": "Other Himachal Pradesh languages (e.g. Gahri, Spiti) appear, which must NOT be mixed with Pattani/Swangla."
+    },
+    {
+      "id": "community-fieldwork",
+      "title": "Community-Contributed Consented Fieldwork Records",
+      "authors": ["Consenting Swangla / Pattani-speaking community contributors"],
+      "year": null,
+      "type": "community_fieldwork",
+      "license": "CC BY 4.0 (per consented submission; or contributor-specified license)",
+      "redistributable": true,
+      "imported": false,
+      "imported_scope": "None preloaded; used exclusively when approved and consented community submissions are promoted via SubmissionPromoter.",
+      "notes": "Reserved source_id for verified fieldwork promoted out of the ReviewQueue without altering historical LSI (1909) records."
     }
   ]
 }

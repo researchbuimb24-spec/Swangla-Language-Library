@@ -6,6 +6,7 @@ import argparse
 import getpass
 import json
 import os
+from pathlib import Path
 import sys
 from typing import Sequence
 
@@ -30,6 +31,7 @@ from .fieldwork import (
     VocabularyCollector,
     export_verified_vocabulary,
 )
+from .fieldwork.fieldwork_session import default_fieldwork_db_path
 from .grammar import Grammar
 from .learning import Learner
 from .nlp import SearchEngine
@@ -381,17 +383,18 @@ def main(argv: Sequence[str] | None = None) -> int:
         return 0
 
     if args.command == "fieldwork-add-word":
-        sub = VocabularyCollector().create(
-            original_spelling=args.original_spelling,
-            variety_scope=args.variety,
-            consent_granted=args.consent,
-            english=args.english,
-            hindi=args.hindi,
-            village=args.village,
-            pos=args.pos,
-            source_note=args.source_note,
-        )
         with FieldworkSessionManager(args.fieldwork_db) as fw:
+            sub = VocabularyCollector().create(
+                submission_id=fw.next_vocab_id(),
+                original_spelling=args.original_spelling,
+                variety_scope=args.variety,
+                consent_granted=args.consent,
+                english=args.english,
+                hindi=args.hindi,
+                village=args.village,
+                pos=args.pos,
+                source_note=args.source_note,
+            )
             sid = fw.add_vocab(sub)
         with ReviewQueue(args.review_db) as rq:
             queued = rq.enqueue(item_id=sid, item_type="word", payload=sub.public_dict())
@@ -399,16 +402,17 @@ def main(argv: Sequence[str] | None = None) -> int:
         return 0
 
     if args.command == "fieldwork-add-sentence":
-        sub = SentenceCollector().create(
-            native_text=args.native_text,
-            variety_scope=args.variety,
-            consent_granted=args.consent,
-            english_translation=args.english,
-            hindi_translation=args.hindi,
-            village=args.village,
-            source_note=args.source_note,
-        )
         with FieldworkSessionManager(args.fieldwork_db) as fw:
+            sub = SentenceCollector().create(
+                submission_id=fw.next_sentence_id(),
+                native_text=args.native_text,
+                variety_scope=args.variety,
+                consent_granted=args.consent,
+                english_translation=args.english,
+                hindi_translation=args.hindi,
+                village=args.village,
+                source_note=args.source_note,
+            )
             sid = fw.add_sentence(sub)
         with ReviewQueue(args.review_db) as rq:
             queued = rq.enqueue(item_id=sid, item_type="sentence", payload=sub.public_dict())
@@ -442,6 +446,12 @@ def main(argv: Sequence[str] | None = None) -> int:
                 res = rq.reject(args.item_id, reviewer_id=args.reviewer, comment=args.comment)
             else:
                 res = rq.request_correction(args.item_id, reviewer_id=args.reviewer, comment=args.comment)
+            matched = [r for r in rq.list_all() if r["item_id"] == args.item_id]
+        if args.action == "approve" and matched:
+            fw_path = Path(args.fieldwork_db) if args.fieldwork_db else default_fieldwork_db_path()
+            if fw_path.exists():
+                with FieldworkSessionManager(fw_path) as fw:
+                    fw.try_update_status(args.item_id, str(matched[0]["item_type"]), args.target_status)
         print(json.dumps(res, ensure_ascii=False, indent=2))
         return 0
 

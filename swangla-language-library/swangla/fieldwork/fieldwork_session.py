@@ -73,8 +73,41 @@ class FieldworkSessionManager:
         self.close()
 
     def _next_id(self, table: str, prefix: str) -> str:
-        cnt = int(self.conn.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0])
-        return f"{prefix}-{cnt + 1:06d}"
+        col = "session_id" if table == "fieldwork_sessions" else "submission_id"
+        seq = int(self.conn.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0]) + 1
+        while True:
+            cand = f"{prefix}-{seq:06d}"
+            exists = self.conn.execute(
+                f"SELECT 1 FROM {table} WHERE {col} = ?", (cand,)
+            ).fetchone()
+            if not exists:
+                return cand
+            seq += 1
+
+    def next_vocab_id(self) -> str:
+        """Return a collision-free sequential ``FWV-000001`` submission ID."""
+        return self._next_id("vocab_submissions", "FWV")
+
+    def next_sentence_id(self) -> str:
+        """Return a collision-free sequential ``FWS-000001`` submission ID."""
+        return self._next_id("sentence_submissions", "FWS")
+
+    def try_update_status(self, submission_id: str, item_type: str, new_status: str) -> bool:
+        """Update submission status if it exists in this DB; return True if updated."""
+        table = "vocab_submissions" if item_type == "word" else "sentence_submissions"
+        row = self.conn.execute(
+            f"SELECT payload_json FROM {table} WHERE submission_id = ?", (submission_id,)
+        ).fetchone()
+        if not row:
+            return False
+        payload = json.loads(row[0])
+        payload["verification_status"] = new_status
+        with self.conn:
+            self.conn.execute(
+                f"UPDATE {table} SET verification_status=?, payload_json=? WHERE submission_id=?",
+                (new_status, json.dumps(payload, ensure_ascii=False), submission_id),
+            )
+        return True
 
     def start_session(
         self,

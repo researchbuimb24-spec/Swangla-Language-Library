@@ -3,12 +3,15 @@
 from __future__ import annotations
 
 from collections import Counter
+from pathlib import Path
 from typing import Any
 
 from ..dictionary import DictionaryStore, find_duplicates
 from ..fieldwork import FieldworkSessionManager
+from ..fieldwork.fieldwork_session import default_fieldwork_db_path
 from ..speech import AudioLinkManager
 from ..verification import ReviewQueue
+from ..verification.review_queue import default_review_db_path
 
 
 def generate_quality_report(
@@ -21,12 +24,23 @@ def generate_quality_report(
     """Generate unified report keeping historical and community datasets separate."""
     hist = DictionaryStore(dictionary_path).load()
     dups = find_duplicates(hist)
-    with FieldworkSessionManager(fieldwork_db_path) as fw:
-        new_vocab = fw.list_vocab()
-        new_sents = fw.list_sentences()
-    with ReviewQueue(review_db_path) as rq:
-        pending = rq.list_all(queue_state="pending")
-        rejected = rq.list_all(queue_state="rejected")
+    fw_path = Path(fieldwork_db_path) if fieldwork_db_path else default_fieldwork_db_path()
+    if fw_path.exists():
+        with FieldworkSessionManager(fw_path) as fw:
+            new_vocab = fw.list_vocab()
+            new_sents = fw.list_sentences()
+    else:
+        new_vocab = []
+        new_sents = []
+
+    rq_path = Path(review_db_path) if review_db_path else default_review_db_path()
+    if rq_path.exists():
+        with ReviewQueue(rq_path) as rq:
+            pending = rq.list_all(queue_state="pending")
+            rejected = rq.list_all(queue_state="rejected")
+    else:
+        pending = []
+        rejected = []
 
     all_dialects = Counter(e.variety_scope for e in hist)
     all_dialects.update(v.variety_scope for v in new_vocab)

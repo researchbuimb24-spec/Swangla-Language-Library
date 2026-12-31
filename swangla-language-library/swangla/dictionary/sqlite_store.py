@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import csv
 import json
+import re
 import sqlite3
 from pathlib import Path
 from typing import Any, Iterable, Iterator
@@ -375,11 +376,12 @@ class SQLiteDictionaryStore:
 
         if query.strip():
             folded = fold_diacritics(query)
-            tokens = [tok for tok in folded.replace('"', "").split() if tok]
-            if tokens:
-                match_expr = " AND ".join(f"{tok}*" for tok in tokens)
-                where.append("e.id IN (SELECT id FROM entries_fts WHERE entries_fts MATCH ?)")
-                params.append(match_expr)
+            tokens = [tok for tok in re.findall(r"\w+", folded, flags=re.UNICODE) if tok]
+            if not tokens:
+                return []
+            match_expr = " AND ".join(f'"{tok}"*' for tok in tokens)
+            where.append("e.id IN (SELECT id FROM entries_fts WHERE entries_fts MATCH ?)")
+            params.append(match_expr)
 
         if semantic_category:
             where.append("e.semantic_category = ?")
